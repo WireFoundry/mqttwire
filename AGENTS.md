@@ -128,7 +128,7 @@ Follow `.editorconfig`; these supplement it:
 * Commit only the files of the change; leave unrelated local files untracked.
 * Pull request title: `#<IssueNumber> - <IssueTitle>.` The squash commit on `main` takes it, with the PR number appended. The description links the issue with `Closes #<IssueNumber>`.
 * Answer each review comment in its thread. Resolve the thread when the change is pushed; leave it open when the answer is a disagreement or a deferral to another issue.
-* Tags, GitHub releases and publishing to nuget.org are the owner's call. Ask first. A release is the tag alone: pushing `v0.1.0-preview.4` builds, tests and packs both packages as `0.1.0-preview.4` (the version comes from the tag, through `Directory.Build.props`; every other build is `0.0.0-dev`), and CI's `publish` job pushes them to nuget.org through Trusted Publishing once the build and the interop pass and the owner approves the release on GitHub (the environment `production`). CI refuses a tag that does not name the newest heading of `CHANGELOG.md`. No commit names the version.
+* Tags, GitHub releases and publishing to nuget.org are the owner's call. Ask first. A release is the tag alone: pushing `v0.1.0-preview.4` builds, tests and packs both packages as `0.1.0-preview.4` (the version comes from the tag, through `Directory.Build.props`; every other build is `0.0.0-dev`), and CI's `publish` job pushes them to nuget.org through Trusted Publishing once the build and the interop pass and the owner approves the release on GitHub (the environment `release`). CI refuses a tag that does not name the newest heading of `CHANGELOG.md`. No commit names the version.
 
 ## Code Review Rules
 

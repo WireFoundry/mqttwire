@@ -217,7 +217,7 @@ finally
 }
 ```
 
-[`samples/RetainedStore`](https://github.com/mo-esmp/mqttwire/tree/main/samples/RetainedStore)
+[`samples/RetainedStore`](https://github.com/WireFoundry/mqttwire/tree/main/samples/RetainedStore)
 is such a host, with a store on SQLite.
 
 - **`SaveAsync` must be repeatable.** A call that throws is followed by others with the same

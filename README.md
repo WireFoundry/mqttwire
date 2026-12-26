@@ -1,6 +1,6 @@
 # MqttWire
 
-[![CI](https://github.com/mo-esmp/MqttWire/actions/workflows/ci.yml/badge.svg)](https://github.com/mo-esmp/MqttWire/actions/workflows/ci.yml)
+[![CI](https://github.com/WireFoundry/mqttwire/actions/workflows/ci.yml/badge.svg)](https://github.com/WireFoundry/mqttwire/actions/workflows/ci.yml)
 [![NuGet](https://img.shields.io/nuget/v/MqttWire.svg)](https://www.nuget.org/packages/MqttWire)
 
 A lean MQTT 5 connection server and client for .NET, over WebSockets. Your app decides who
@@ -72,7 +72,7 @@ await client.SubscribeAsync("rooms/lobby", MqttQoS.AtLeastOnce, cancellationToke
 MqttRequestResult published = await client.PublishAsync("rooms/lobby", payload, MqttQoS.AtLeastOnce);
 ```
 
-[Getting started](https://github.com/mo-esmp/mqttwire/blob/main/docs/getting-started.md) turns this into a running chat, with a
+[Getting started](https://github.com/WireFoundry/mqttwire/blob/main/docs/getting-started.md) turns this into a running chat, with a
 console client, in about ten minutes.
 
 ## What you get
@@ -95,7 +95,7 @@ console client, in about ten minutes.
   your own. Request and response properties pass through unaltered.
 - **A client with no dependencies.** It runs in Blazor WebAssembly, takes an opt-in
   reconnecting client, and is faster than MQTTnet's client in every run of
-  [the comparison](https://github.com/mo-esmp/mqttwire/blob/main/docs/performance.md).
+  [the comparison](https://github.com/WireFoundry/mqttwire/blob/main/docs/performance.md).
 
 ## Packages
 
@@ -106,7 +106,7 @@ console client, in about ten minutes.
 
 An ASP.NET Core host adds the server, which brings `MqttWire` with it. A client, whether a
 console application, a service or a Blazor WebAssembly application, adds the client only
-([Getting started](https://github.com/mo-esmp/mqttwire/blob/main/docs/getting-started.md) shows both). `MqttWire.Server` needs ASP.NET
+([Getting started](https://github.com/WireFoundry/mqttwire/blob/main/docs/getting-started.md) shows both). `MqttWire.Server` needs ASP.NET
 Core, so it cannot be added to a Blazor WebAssembly project.
 
 Both need .NET 10 or .NET 11, and each package carries a build for each. Keep the two on the
@@ -115,16 +115,16 @@ in its dependency.
 
 ## Documentation
 
-- [Getting started](https://github.com/mo-esmp/mqttwire/blob/main/docs/getting-started.md): a server and a console client chatting, in about ten minutes
-- [The server](https://github.com/mo-esmp/mqttwire/blob/main/docs/server.md): the handler, registration, options, properties, subscription identifiers, sessions and enhanced authentication
-- [The client](https://github.com/mo-esmp/mqttwire/blob/main/docs/client.md): connecting, publishing, sessions, authenticating with a challenge, the reconnecting client and Blazor WebAssembly
-- [API reference](https://github.com/mo-esmp/mqttwire/blob/main/docs/api-reference.md): every public type and member of both packages, with its purpose
-- [Routing with MqttTopicRouter](https://github.com/mo-esmp/mqttwire/blob/main/docs/router.md): routing between clients, shared subscriptions, retained messages and a store that keeps them across a restart
-- [MQTT 5 support](https://github.com/mo-esmp/mqttwire/blob/main/docs/mqtt-support.md): what happens to every packet and property, with the limits and deadlines
-- [Performance](https://github.com/mo-esmp/mqttwire/blob/main/docs/performance.md): the measurements, the comparison with MQTTnet, and how to run the benchmarks
-- [Metrics of the server](https://github.com/mo-esmp/mqttwire/blob/main/docs/metrics.md): turning them on, the instruments and their tags, and how to read them
-- [Group chat sample](https://github.com/mo-esmp/mqttwire/tree/main/samples/GroupChat): shared topics through a handler and `MqttTopicRouter`, with a Blazor WebAssembly client
-- [Changelog](https://github.com/mo-esmp/mqttwire/blob/main/CHANGELOG.md) and [roadmap](https://github.com/mo-esmp/mqttwire/blob/main/docs/roadmap.md)
+- [Getting started](https://github.com/WireFoundry/mqttwire/blob/main/docs/getting-started.md): a server and a console client chatting, in about ten minutes
+- [The server](https://github.com/WireFoundry/mqttwire/blob/main/docs/server.md): the handler, registration, options, properties, subscription identifiers, sessions and enhanced authentication
+- [The client](https://github.com/WireFoundry/mqttwire/blob/main/docs/client.md): connecting, publishing, sessions, authenticating with a challenge, the reconnecting client and Blazor WebAssembly
+- [API reference](https://github.com/WireFoundry/mqttwire/blob/main/docs/api-reference.md): every public type and member of both packages, with its purpose
+- [Routing with MqttTopicRouter](https://github.com/WireFoundry/mqttwire/blob/main/docs/router.md): routing between clients, shared subscriptions, retained messages and a store that keeps them across a restart
+- [MQTT 5 support](https://github.com/WireFoundry/mqttwire/blob/main/docs/mqtt-support.md): what happens to every packet and property, with the limits and deadlines
+- [Performance](https://github.com/WireFoundry/mqttwire/blob/main/docs/performance.md): the measurements, the comparison with MQTTnet, and how to run the benchmarks
+- [Metrics of the server](https://github.com/WireFoundry/mqttwire/blob/main/docs/metrics.md): turning them on, the instruments and their tags, and how to read them
+- [Group chat sample](https://github.com/WireFoundry/mqttwire/tree/main/samples/GroupChat): shared topics through a handler and `MqttTopicRouter`, with a Blazor WebAssembly client
+- [Changelog](https://github.com/WireFoundry/mqttwire/blob/main/CHANGELOG.md) and [roadmap](https://github.com/WireFoundry/mqttwire/blob/main/docs/roadmap.md)
 
 ## With a coding assistant
 
@@ -138,7 +138,7 @@ dotnet-package-skills install
 ```
 
 It writes to `.agents/skills`; `-d .claude/skills` puts them where Claude Code looks. Run it again after an upgrade.
-You can also copy a folder of [`skills`](https://github.com/mo-esmp/mqttwire/tree/main/skills) by hand. A skill is
+You can also copy a folder of [`skills`](https://github.com/WireFoundry/mqttwire/tree/main/skills) by hand. A skill is
 text your assistant follows, so read it first.
 
 ## Limits
@@ -157,12 +157,12 @@ text your assistant follows, so read it first.
 - No raw TCP endpoint and no MQTT 3.x: MQTT 5 over WebSockets only.
 
 The full list is in
-[docs/mqtt-support.md](https://github.com/mo-esmp/mqttwire/blob/main/docs/mqtt-support.md).
+[docs/mqtt-support.md](https://github.com/WireFoundry/mqttwire/blob/main/docs/mqtt-support.md).
 
 ## Security
 
 To report a vulnerability, follow the
-[security policy](https://github.com/mo-esmp/mqttwire/security/policy) and do not open a public
+[security policy](https://github.com/WireFoundry/mqttwire/security/policy) and do not open a public
 issue. The policy also says what MqttWire bounds on each connection and across them, and what
 it leaves to your host: authentication, TLS and how fast clients may connect.
 
@@ -188,4 +188,4 @@ dotnet pack src/MqttWire.Server -c Release -o artifacts/packages -p:Version=99.0
 
 ## License
 
-[MIT](https://github.com/mo-esmp/mqttwire/blob/main/LICENSE)
+[MIT](https://github.com/WireFoundry/mqttwire/blob/main/LICENSE)

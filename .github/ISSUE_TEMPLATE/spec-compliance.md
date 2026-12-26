@@ -17,7 +17,7 @@ The section of the [MQTT 5.0 standard](https://docs.oasis-open.org/mqtt/mqtt/v5.
 and, where there is one, its normative statement (for example `[MQTT-3.1.2-3]`).
 
 **docs/mqtt-support.md reference**
-The section or table row of [docs/mqtt-support.md](https://github.com/mo-esmp/mqttwire/blob/main/docs/mqtt-support.md) this concerns, or
+The section or table row of [docs/mqtt-support.md](https://github.com/WireFoundry/mqttwire/blob/main/docs/mqtt-support.md) this concerns, or
 "not covered".
 
 **Side**

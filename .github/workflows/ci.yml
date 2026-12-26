@@ -31,7 +31,7 @@ permissions:
 # Every action is pinned to a commit: a tag such as v7 can be moved, and what these actions touch is published. The
 # comment beside a commit names its version, and Dependabot updates both.
 jobs:
-  # The publish job waits for a reviewer of the environment "production". GitHub creates an environment that is missing,
+  # The publish job waits for a reviewer of the environment "release". GitHub creates an environment that is missing,
   # without reviewers, and would publish at once. So a tag's run fails here, in seconds, and publishes nothing. Once the
   # reviewer is set, "Re-run failed jobs" is enough. A job of its own, so that only it may read the environment.
   release-approval:
@@ -41,11 +41,11 @@ jobs:
     permissions:
       actions: read # to read the environment
     steps:
-      - name: Check that the environment "production" has a required reviewer
+      - name: Check that the environment "release" has a required reviewer
         run: |
-          reviewers="$(gh api "repos/$GITHUB_REPOSITORY/environments/production" --jq '[.protection_rules[]? | select(.type == "required_reviewers") | .reviewers[]] | length')" || reviewers=0
+          reviewers="$(gh api "repos/$GITHUB_REPOSITORY/environments/release" --jq '[.protection_rules[]? | select(.type == "required_reviewers") | .reviewers[]] | length')" || reviewers=0
           if ! [ "$reviewers" -gt 0 ]; then
-            echo "::error::The environment 'production' does not exist or has no required reviewer. Set one in the repository's settings, under Environments, and run this again."
+            echo "::error::The environment 'release' does not exist or has no required reviewer. Set one in the repository's settings, under Environments, and run this again."
             exit 1
           fi
         env:
@@ -138,7 +138,7 @@ jobs:
     needs: [release-approval, dotnet, interop-js]
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    environment: production
+    environment: release
     permissions:
       id-token: write # lets the job request the token from GitHub
     steps:

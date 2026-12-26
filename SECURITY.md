@@ -15,7 +15,7 @@ pre-release of both; it is not backported to an earlier one.
 If you discover a security vulnerability, please report it responsibly:
 
 1. **Do not** open a public issue, discussion or pull request.
-2. Use [GitHub's private vulnerability reporting](https://github.com/mo-esmp/mqttwire/security/advisories/new).
+2. Use [GitHub's private vulnerability reporting](https://github.com/WireFoundry/mqttwire/security/advisories/new).
 3. Include a description of the vulnerability, the version and the side it is on (the client,
    the reconnecting client or the server), steps to reproduce (the bytes a peer sends are the
    most useful), and its potential impact.

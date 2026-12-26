@@ -100,7 +100,7 @@ public sealed class HubHandler(MqttTopicRouter router) : IMqttWireHandler   // o
 
 ## More
 
-Read only what the task needs, at `https://raw.githubusercontent.com/mo-esmp/mqttwire/main/docs/`: `server.md`
+Read only what the task needs, at `https://raw.githubusercontent.com/WireFoundry/mqttwire/main/docs/`: `server.md`
 (options, sessions, properties, enhanced authentication), `router.md` (shared subscriptions, retained messages, the
 store), `mqtt-support.md` (every packet and limit), `metrics.md`. They describe the latest source, which can be ahead
 of the installed package; the XML documentation beside the package's DLL matches it exactly.

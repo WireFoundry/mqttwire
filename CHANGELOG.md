@@ -38,6 +38,12 @@ one, is the day the release was tagged; nuget.org and the tag also record it.
   [Keeping retained messages across a restart](docs/router.md#keeping-retained-messages-across-a-restart),
   and `samples/RetainedStore`, a host with a store on SQLite.
 
+### MqttWire and MqttWire.Server
+
+- **The repository moved to [WireFoundry/mqttwire](https://github.com/WireFoundry/mqttwire).** The packages' project,
+  repository and release notes links, their README and the agent skills name the new address. GitHub redirects the old
+  one.
+
 ## 0.1.0-preview.7 (2026-12-19)
 
 ### MqttWire.Server

@@ -110,7 +110,7 @@ Follow `.editorconfig`; these supplement it:
 ## Build, CI & Docs
 
 * Before every commit: `dotnet build -c Release` with 0 warnings, and `dotnet test` green.
-* CI runs on Linux (`.github/workflows/ci.yml`): the build, both test projects, both packs and the MQTT.js interop, each for `net10.0` and `net11.0`, and on a `v*` tag the publish to nuget.org. A green run on Windows is not enough, since socket timing differs; check CI after every push.
+* CI runs on Linux (`.github/workflows/ci.yml`): the build, both test projects, both packs and the MQTT.js interop, each for `net10.0` and `net11.0`, and on a `v*` tag the publish to nuget.org, once the owner approves it. A green run on Windows is not enough, since socket timing differs; check CI after every push.
 * `docs/specs` is the authority. Code that has to diverge from a spec updates the spec in the same pull request. A change to an approved design is written as a dated amendment design that names the section it amends.
 * Keep these in step with the code in the same pull request:
   * `CHANGELOG.md`: an entry under the newest heading, by package, for every change a user can see. The newest heading is the next release; if its tag has been pushed, start a new heading above it with the next version.
@@ -128,7 +128,7 @@ Follow `.editorconfig`; these supplement it:
 * Commit only the files of the change; leave unrelated local files untracked.
 * Pull request title: `#<IssueNumber> - <IssueTitle>.` The squash commit on `main` takes it, with the PR number appended. The description links the issue with `Closes #<IssueNumber>`.
 * Answer each review comment in its thread. Resolve the thread when the change is pushed; leave it open when the answer is a disagreement or a deferral to another issue.
-* Tags, GitHub releases and publishing to nuget.org are the owner's call. Ask first. A release is the tag alone: pushing `v0.1.0-preview.4` builds, tests and packs both packages as `0.1.0-preview.4` (the version comes from the tag, through `Directory.Build.props`; every other build is `0.0.0-dev`), and CI's `publish` job pushes them to nuget.org through Trusted Publishing once the build and the interop pass. CI refuses a tag that does not name the newest heading of `CHANGELOG.md`. No commit names the version.
+* Tags, GitHub releases and publishing to nuget.org are the owner's call. Ask first. A release is the tag alone: pushing `v0.1.0-preview.4` builds, tests and packs both packages as `0.1.0-preview.4` (the version comes from the tag, through `Directory.Build.props`; every other build is `0.0.0-dev`), and CI's `publish` job pushes them to nuget.org through Trusted Publishing once the build and the interop pass and the owner approves the release on GitHub (the environment `production`). CI refuses a tag that does not name the newest heading of `CHANGELOG.md`. No commit names the version.
 
 ## Code Review Rules
 

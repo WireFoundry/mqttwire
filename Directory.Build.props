@@ -27,12 +27,12 @@
     <Authors>Mohsen Esmailpour</Authors>
     <Copyright>Copyright (c) 2026 Mohsen Esmailpour</Copyright>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
-    <PackageProjectUrl>https://github.com/mo-esmp/mqttwire</PackageProjectUrl>
-    <RepositoryUrl>https://github.com/mo-esmp/mqttwire</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/WireFoundry/mqttwire</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/WireFoundry/mqttwire</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageIcon>icon.png</PackageIcon>
-    <PackageReleaseNotes>https://github.com/mo-esmp/mqttwire/blob/main/CHANGELOG.md</PackageReleaseNotes>
+    <PackageReleaseNotes>https://github.com/WireFoundry/mqttwire/blob/main/CHANGELOG.md</PackageReleaseNotes>
     <PublishRepositoryUrl>true</PublishRepositoryUrl>
     <EmbedUntrackedSources>true</EmbedUntrackedSources>
     <IncludeSymbols>true</IncludeSymbols>

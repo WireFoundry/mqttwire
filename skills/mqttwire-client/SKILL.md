@@ -70,6 +70,6 @@ MqttRequestResult sent = await client.PublishAsync("meters/17/reading", payload,
 
 ## More
 
-`https://raw.githubusercontent.com/mo-esmp/mqttwire/main/docs/client.md` has sessions, request and response
+`https://raw.githubusercontent.com/WireFoundry/mqttwire/main/docs/client.md` has sessions, request and response
 properties, subscription identifiers and enhanced authentication. It describes the latest source, which can be ahead
 of the installed package; the XML documentation beside the package's DLL matches it exactly.
